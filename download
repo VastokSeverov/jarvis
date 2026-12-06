@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.running
+token.json
+credentials.json
+files/
+logs/
+vastok_user.session*
+outlook_token.json

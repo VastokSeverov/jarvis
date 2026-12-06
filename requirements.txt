@@ -1,0 +1,16 @@
+aiogram>=3.13
+aiohttp>=3.9
+ollama>=0.4
+asyncpg>=0.29
+apscheduler>=3.10,<4
+python-dotenv>=1.0
+tzdata
+pypdf>=4.0
+python-docx>=1.1
+openpyxl>=3.1
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
+google-auth-httplib2>=0.2
+# v6: Telegram userbot, Outlook
+telethon>=1.42
+msal>=1.31
